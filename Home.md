@@ -28,14 +28,15 @@ flowchart TB
     ExternalApiAdapter["External API Adapter"]
     TestAdapter["Test / Mock Adapters"]
   end
-
-  Domain --> UseCases
-  UseCases --> InboundPorts
-  UseCases --> OutboundPorts
-  InboundPorts --> WebAdapter
-  OutboundPorts --> RepoAdapter
-  OutboundPorts --> ExternalApiAdapter
-  OutboundPorts --> TestAdapter
+```
+```text
+Domain --> UseCases
+UseCases --> InboundPorts
+UseCases --> OutboundPorts
+InboundPorts --> WebAdapter
+OutboundPorts --> RepoAdapter
+OutboundPorts --> ExternalApiAdapter
+OutboundPorts --> TestAdapter
 
 wallet-hexagonal/
 ├─ domain/
